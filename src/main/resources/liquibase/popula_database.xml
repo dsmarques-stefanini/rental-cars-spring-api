@@ -5,8 +5,8 @@
         xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.4.xsd">
 
     <changeSet id="insert-data" author="name">
-        <!-- Insert data into carro table -->
         <insert tableName="carro">
+            <column name="id" valueNumeric="1"/>
             <column name="modelo" value="GOL"/>
             <column name="ano" value="2020"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -15,6 +15,7 @@
             <column name="vlr_diaria" valueNumeric="185.00"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="2"/>
             <column name="modelo" value="GOL"/>
             <column name="ano" value="2022"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -23,6 +24,7 @@
             <column name="vlr_diaria" valueNumeric="199.85"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="3"/>
             <column name="modelo" value="POLO"/>
             <column name="ano" value="2019"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -31,6 +33,7 @@
             <column name="vlr_diaria" valueNumeric="225.00"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="4"/>
             <column name="modelo" value="VITRUS"/>
             <column name="ano" value="2023"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -39,6 +42,7 @@
             <column name="vlr_diaria" valueNumeric="244.87"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="5"/>
             <column name="modelo" value="JETTA"/>
             <column name="ano" value="2024"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -47,6 +51,7 @@
             <column name="vlr_diaria" valueNumeric="298.89"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="6"/>
             <column name="modelo" value="COROLLA"/>
             <column name="ano" value="2020"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -55,6 +60,7 @@
             <column name="vlr_diaria" valueNumeric="252.27"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="7"/>
             <column name="modelo" value="RAV4"/>
             <column name="ano" value="2023"/>
             <column name="qtd_passageiros" valueNumeric="7"/>
@@ -63,6 +69,7 @@
             <column name="vlr_diaria" valueNumeric="342.50"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="8"/>
             <column name="modelo" value="FOCUS"/>
             <column name="ano" value="2018"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -71,6 +78,7 @@
             <column name="vlr_diaria" valueNumeric="300.00"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="9"/>
             <column name="modelo" value="UNO"/>
             <column name="ano" value="2022"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -79,6 +87,7 @@
             <column name="vlr_diaria" valueNumeric="150.00"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="10"/>
             <column name="modelo" value="MOBI"/>
             <column name="ano" value="2021"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -87,6 +96,7 @@
             <column name="vlr_diaria" valueNumeric="177.90"/>
         </insert>
         <insert tableName="carro">
+            <column name="id" valueNumeric="11"/>
             <column name="modelo" value="ARGO"/>
             <column name="ano" value="2023"/>
             <column name="qtd_passageiros" valueNumeric="5"/>
@@ -94,100 +104,131 @@
             <column name="fabricante" value="Fiat"/>
             <column name="vlr_diaria" valueNumeric="199.99"/>
         </insert>
+        <insert tableName="carro">
+            <column name="id" valueNumeric="15"/>
+            <column name="modelo" value="CRV"/>
+            <column name="ano" value="2022"/>
+            <column name="qtd_passageiros" valueNumeric="5"/>
+            <column name="km" valueNumeric="30000"/>
+            <column name="fabricante" value="Honda"/>
+            <column name="vlr_diaria" valueNumeric="250.00"/>
+        </insert>
+        <insert tableName="carro">
+            <column name="id" valueNumeric="32"/>
+            <column name="modelo" value="HB20"/>
+            <column name="ano" value="2023"/>
+            <column name="qtd_passageiros" valueNumeric="5"/>
+            <column name="km" valueNumeric="50000"/>
+            <column name="fabricante" value="Hyundai"/>
+            <column name="vlr_diaria" valueNumeric="180.00"/>
+        </insert>
 
-        <!-- Insert data into cliente table -->
         <insert tableName="cliente">
+            <column name="id" valueNumeric="1"/>
             <column name="nome" value="Lucas Joaquim Almada"/>
             <column name="cpf" value="43374922759"/>
             <column name="cnh" value="29677677708"/>
             <column name="telefone" value="65991842240"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="2"/>
             <column name="nome" value="Carlos Eduardo Anthony Isaac de Paula"/>
             <column name="cpf" value="83413989073"/>
             <column name="cnh" value="01981669301"/>
             <column name="telefone" value="44992220053"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="3"/>
             <column name="nome" value="Priscila Márcia Sebastiana Costa"/>
             <column name="cpf" value="06154891091"/>
             <column name="cnh" value="13079541770"/>
             <column name="telefone" value="49997839265"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="4"/>
             <column name="nome" value="Luciana Isis Maitê Ferreira"/>
             <column name="cpf" value="85234015041"/>
             <column name="cnh" value="97655795804"/>
             <column name="telefone" value="14994676214"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="5"/>
             <column name="nome" value="Pedro Henrique Thales Lopes"/>
             <column name="cpf" value="09878066029"/>
             <column name="cnh" value="17851584547"/>
             <column name="telefone" value="67981141924"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="6"/>
             <column name="nome" value="Ricardo Mateus Ribeiro"/>
             <column name="cpf" value="58783795030"/>
             <column name="cnh" value="04708033928"/>
             <column name="telefone" value="61994669121"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="7"/>
             <column name="nome" value="Alícia Fabiana Pires"/>
             <column name="cpf" value="39198924028"/>
             <column name="cnh" value="38882828503"/>
             <column name="telefone" value="63987092349"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="8"/>
             <column name="nome" value="Bryan Thales Erick Moura"/>
             <column name="cpf" value="37886426029"/>
             <column name="cnh" value="82393099363"/>
             <column name="telefone" value="79999244913"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="9"/>
             <column name="nome" value="Geraldo Henry Bernardo da Conceição"/>
             <column name="cpf" value="40168500027"/>
             <column name="cnh" value="82393909363"/>
             <column name="telefone" value="51986656408"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="10"/>
             <column name="nome" value="Teresinha Nair Campos"/>
             <column name="cpf" value="19797478068"/>
             <column name="cnh" value="39388472407"/>
             <column name="telefone" value="49992792615"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="11"/>
             <column name="nome" value="Marcos Vinicius Erick Henry Peixoto"/>
             <column name="cpf" value="90883468018"/>
             <column name="cnh" value="16344178208"/>
             <column name="telefone" value="79989157613"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="12"/>
             <column name="nome" value="Carla Sabrina Melissa Fogaça"/>
             <column name="cpf" value="48948467050"/>
             <column name="cnh" value="65468577774"/>
             <column name="telefone" value="68987657032"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="13"/>
             <column name="nome" value="Sebastião Martin Teixeira"/>
             <column name="cpf" value="09045710099"/>
             <column name="cnh" value="16100326509"/>
             <column name="telefone" value="69984198300"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="14"/>
             <column name="nome" value="Tiago Vinicius Gomes"/>
             <column name="cpf" value="92804928020"/>
             <column name="cnh" value="74619860950"/>
             <column name="telefone" value="31991953336"/>
         </insert>
         <insert tableName="cliente">
+            <column name="id" valueNumeric="15"/>
             <column name="nome" value="Luiz Thomas Peixoto"/>
             <column name="cpf" value="19519417052"/>
             <column name="cnh" value="36938544931"/>
             <column name="telefone" value="48984907165"/>
         </insert>
 
-        <!-- Insert data into ALUGUEL table -->
         <insert tableName="aluguel">
             <column name="carro_id" valueNumeric="2"/>
             <column name="cliente_id" valueNumeric="4"/>
@@ -213,5 +254,4 @@
             <column name="pago" valueBoolean="false"/>
         </insert>
     </changeSet>
-
 </databaseChangeLog>
